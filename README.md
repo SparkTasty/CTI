@@ -7,7 +7,7 @@ A responsive static website for Cheng Tai Interior. No build step or framework i
 Open `index.html` in a browser or run `python3 -m http.server 8000` from this folder.
 
 ## WhatsApp enquiries
-
+ 
 All enquiry links open WhatsApp at **+65 9126 3923**. The website does not include a contact form, collect enquiry submissions or store enquiry data. Visitors choose whether to start a WhatsApp conversation.
 
 ## Privacy policy
