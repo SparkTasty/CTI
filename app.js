@@ -51,3 +51,85 @@ document.addEventListener('DOMContentLoaded',()=>{
   const projectFilters=document.getElementById('projectFilters');let projectType='all';projectFilters.addEventListener('click',e=>{const b=e.target.closest('[data-type]');if(!b)return;projectType=b.dataset.type;setActive(projectFilters,b);renderProjects(projectType,document.getElementById('projectStyle').value)});document.getElementById('projectStyle').addEventListener('change',e=>renderProjects(projectType,e.target.value));
 
 });
+
+
+/* Cinematic motion system — native browser APIs, no added dependencies. */
+(() => {
+  const bootCinema = () => {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const body = document.body;
+    body.classList.add('js-cinema');
+    const revealSelector = [
+      '.intro-label', '.intro-copy', '.intro-image', '.section-heading',
+      '.service-card', '.style-card', '.res-row', '.commercial-feature',
+      '.commercial-types article', '.maintenance-card', '.project-card',
+      '.why-image', '.why-copy', '.closing-inner'
+    ].join(',');
+    const reveal = (root = document) => {
+      root.querySelectorAll(revealSelector).forEach((node) => {
+        if (node.hasAttribute('data-cinema-reveal')) return;
+        node.setAttribute('data-cinema-reveal', '');
+        if (reduceMotion || !('IntersectionObserver' in window)) {
+          node.classList.add('is-in-view');
+          return;
+        }
+        observer.observe(node);
+      });
+    };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-in-view');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -7% 0px' });
+    reveal();
+
+    // Cards rendered by the existing inspiration/project filters join the same reveal flow.
+    const grids = document.querySelectorAll('#styleGrid, #projectGrid');
+    if ('MutationObserver' in window) {
+      const mutations = new MutationObserver((records) => {
+        records.forEach((record) => record.addedNodes.forEach((node) => {
+          if (node.nodeType === 1) {
+            if (node.matches?.(revealSelector)) reveal(node.parentElement || document);
+            reveal(node);
+          }
+        }));
+      });
+      grids.forEach((grid) => mutations.observe(grid, { childList: true, subtree: true }));
+    }
+
+    if (reduceMotion) return;
+    const hero = document.querySelector('.hero');
+    const heroImage = document.querySelector('.hero-image');
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        const y = window.scrollY || 0;
+        if (hero && heroImage && y < hero.offsetHeight) {
+          heroImage.style.transform = `scale(1.06) translate3d(0,${y * .16}px,-80px)`;
+        }
+        ticking = false;
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Restrained pointer tilt adds depth on desktop without affecting touch layouts.
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.querySelectorAll('.service-card, .style-card, .project-card, .maintenance-card').forEach((card) => {
+        card.addEventListener('pointermove', (event) => {
+          const rect = card.getBoundingClientRect();
+          const x = (event.clientX - rect.left) / rect.width - .5;
+          const y = (event.clientY - rect.top) / rect.height - .5;
+          card.style.transform = `translateY(-8px) perspective(900px) rotateX(${-y * 5}deg) rotateY(${x * 6}deg) translateZ(12px)`;
+        });
+        card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+      });
+    }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bootCinema, { once: true });
+  else bootCinema();
+})();
