@@ -539,3 +539,111 @@ body {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   .js-cinema [data-cinema-reveal] { opacity: 1; transform: none; }
 }
+
+/* Mobile responsiveness fix — decorative frames must not cross text on small screens */
+@media (max-width: 1100px) {
+  .hero::before { inset: 5% 3% 8% 58%; }
+  .hero::after { right: 3.5%; }
+  .menu-toggle span { background: #f3eee5; }
+  .menu-toggle { border-color: rgba(229,207,164,.55); }
+}
+@media (max-width: 760px) {
+  html, body { overflow-x: clip; }
+  img { max-width: 100%; }
+  .wrap { width: calc(100% - 36px); }
+  .site-header { padding-inline: 18px; }
+  .brand { min-width: 0; }
+  .brand-copy strong { white-space: nowrap; }
+  .menu-toggle { flex: 0 0 auto; }
+
+  .hero {
+    min-height: 0;
+    height: auto;
+    padding: 0;
+    display: flex;
+    align-items: center;
+  }
+  /* The rectangle frame and vertical label are desktop-only decorations */
+  .hero::before,
+  .hero::after,
+  .hero-note,
+  .section:not(.hero)::before,
+  .closing-cta::before,
+  .closing-cta::after,
+  .intro-image::after,
+  .why-image::after {
+    display: none;
+  }
+  .hero-content {
+    width: calc(100% - 36px);
+    padding-top: 58px;
+    padding-bottom: 72px;
+    transform: none;
+  }
+  .hero .eyebrow,
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: .14em;
+    line-height: 1.7;
+  }
+  .hero h1 {
+    font-size: clamp(40px, 11vw, 54px);
+    line-height: 1.06;
+    letter-spacing: -.035em;
+    max-width: 100%;
+    margin-bottom: 18px;
+    overflow-wrap: break-word;
+  }
+  .hero-lead {
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.75;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    margin-top: 26px;
+  }
+  .hero-actions .button {
+    max-width: 100%;
+    min-height: 50px;
+    text-align: center;
+  }
+  .hero-shade {
+    background:
+      linear-gradient(90deg, rgba(8,15,12,.86), rgba(8,15,12,.52) 78%, rgba(8,15,12,.34)),
+      linear-gradient(0deg, rgba(8,15,12,.55), transparent 65%);
+  }
+
+  .section { padding-block: 64px; }
+  .intro-copy h2, .section-heading h2, .why-copy h2, .contact-copy h2,
+  .whatsapp-enquiry h2 {
+    font-size: clamp(31px, 8.4vw, 42px);
+    line-height: 1.16;
+    overflow-wrap: break-word;
+  }
+  .commercial-caption { left: 20px; right: 20px; }
+  .commercial-caption h3 { font-size: clamp(32px, 9vw, 38px); }
+  .res-copy h3 { font-size: clamp(29px, 8vw, 34px); }
+  .closing-cta { padding: 72px 0; }
+  .closing-inner h2 {
+    font-size: clamp(36px, 10vw, 48px);
+    line-height: 1.12;
+    overflow-wrap: break-word;
+  }
+  .service-card, .style-card, .project-card, .maintenance-card {
+    transform: none;
+  }
+  .service-card:hover, .style-card:hover, .project-card:hover, .maintenance-card:hover {
+    transform: none;
+  }
+  .whatsapp-float { right: 14px; bottom: 14px; }
+}
+@media (max-width: 390px) {
+  .wrap, .hero-content { width: calc(100% - 32px); }
+  .site-header { padding-inline: 14px; }
+  .hero-content { padding-top: 48px; padding-bottom: 64px; }
+  .hero h1 { font-size: clamp(38px, 11vw, 44px); }
+  .hero .eyebrow { letter-spacing: .11em; }
+}
