@@ -177,3 +177,9 @@ document.addEventListener('DOMContentLoaded',()=>{
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bootCinema, { once: true });
   else bootCinema();
 })();
+
+// 3D tilt on cards
+document.querySelectorAll('.service-card,.maintenance-card,.project-card,.quick-actions a').forEach(card=>{
+  card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5;const y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(800px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-4px)`;});
+  card.addEventListener('pointerleave',()=>{card.style.transform='';});
+});

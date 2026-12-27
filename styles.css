@@ -835,3 +835,28 @@ h1 em,h2 em,h3 em{color:inherit;font-style:normal}
 .site-header .main-nav a:hover{color:#3d5a80!important}
 .site-header .main-nav .nav-cta{color:#fff!important}
 @media(max-width:900px){.main-nav{background:#fff!important}.main-nav>a{font-size:16px!important;padding:14px 0!important;color:#24344d!important}}
+
+/* Modern 3D Glass (2026-12-27) */
+body{background:radial-gradient(900px 500px at 85% -5%,rgba(59,130,246,.35),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(14,165,233,.18),transparent 60%),#070d1a;color:#e6edf7}
+.site-header{background:rgba(10,18,35,.72)!important;backdrop-filter:blur(18px);border-bottom:1px solid rgba(147,197,253,.18)}
+.brand-copy strong{color:#fff!important}.brand-copy small{color:#93c5fd!important}
+.site-header .main-nav a{color:#e6edf7!important}
+.site-header .main-nav .nav-cta{background:linear-gradient(135deg,#2563eb,#0ea5e9);color:#fff!important;box-shadow:0 10px 24px rgba(37,99,235,.45)}
+.menu-toggle{background:rgba(255,255,255,.06)!important;border-color:rgba(147,197,253,.35)!important}.menu-toggle span{background:#fff!important}
+h1,h2,h3,.section-heading h2,.sub-hero h1,.subpage h2{color:#fff!important}
+p,.section-heading>p{color:#aebdd2!important}
+.section-soft,.projects-section,.closing-cta,.sub-cta{background:linear-gradient(145deg,rgba(30,58,138,.55),rgba(15,23,42,.85))!important;border:1px solid rgba(147,197,253,.18)}
+.service-card,.maintenance-card,.style-card,.project-card,.steps>div,.faq details,.service-list li,.commercial-types article{background:rgba(255,255,255,.055)!important;border:1px solid rgba(147,197,253,.20)!important;backdrop-filter:blur(14px);box-shadow:0 24px 44px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.14);transition:transform .25s ease,box-shadow .25s ease;transform-style:preserve-3d;will-change:transform}
+.service-card h3,.maintenance-card h3,.steps h3,.faq summary,.service-list li{color:#fff!important}
+.hero-image{box-shadow:28px 36px 60px rgba(0,0,0,.5);transform:perspective(900px) rotateY(-5deg) rotateX(2deg)}
+.quick-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-34px auto 14px;position:relative;z-index:5}
+.quick-actions a{background:rgba(255,255,255,.08);border:1px solid rgba(147,197,253,.28);backdrop-filter:blur(16px);border-radius:18px;padding:20px 10px;text-align:center;color:#fff;font-weight:700;box-shadow:0 20px 36px rgba(0,0,0,.4)}
+.quick-actions span{display:block;font-size:28px;margin-bottom:8px}
+.trust-points{display:flex;flex-wrap:wrap;gap:10px 26px;color:#93c5fd;font-size:13px;margin-bottom:10px}
+.button{background:linear-gradient(135deg,#2563eb,#0ea5e9)!important;color:#fff!important;box-shadow:0 14px 30px rgba(37,99,235,.45)}
+.wa-button{background:linear-gradient(135deg,#16a34a,#22c55e)!important;box-shadow:0 14px 30px rgba(34,197,94,.4)}
+.filter-btn,select,input,textarea{background:rgba(255,255,255,.07)!important;color:#fff!important;border-color:rgba(147,197,253,.3)!important}
+.filter-btn.active{background:linear-gradient(135deg,#2563eb,#0ea5e9)!important}
+.site-footer{background:#050a15!important;color:#aebdd2}
+.other-services a{background:rgba(255,255,255,.07);color:#fff;border-color:rgba(147,197,253,.3)}
+@media(max-width:900px){.main-nav{background:rgba(8,15,30,.97)!important}.main-nav>a{color:#fff!important;border-color:rgba(147,197,253,.18)!important}.quick-actions{grid-template-columns:repeat(2,1fr);margin-top:18px}.hero-image{transform:none}}
