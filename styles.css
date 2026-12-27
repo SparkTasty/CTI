@@ -650,3 +650,28 @@ body {
 
 .project-count{color:#b7b3aa;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 16px}
 #projectMore{min-height:50px;margin-top:6px}
+
+/* Soft Blue + White theme (2026-12-27) */
+:root{--paper:#f7fafc;--white:#ffffff;--ink:#24344d;--text:#4b5a6e;--muted:#7d8aa0;--gold:#b28c46;--beige:#e7eef5;--line:#dbe4ee;--dark:#dfe7ef;--cinema-ink:#24344d;--cinema-deep:#dfe7ef}
+body{background:#f7fafc}
+.announcement{background:#24344d;color:#e8eff7}
+.site-header{background:rgba(255,255,255,.97)}
+.brand-mark{background:#dfe7ef;color:#24344d}
+.main-nav .nav-cta,.button-dark{background:#24344d;color:#fff}
+.button-gold{background:#24344d;color:#fff}
+.hero-shade{background:linear-gradient(90deg,rgba(36,52,77,.62),rgba(36,52,77,.28) 60%,rgba(36,52,77,.08))}
+.section-soft,.maintenance-card{background:#eef3f8}
+.service-card,.style-card{background:#fff}
+.section-dark{background:#dfe7ef;color:#24344d}
+.light-heading h2{color:#24344d}
+.light-heading>p{color:#5b6b82}
+.project-card{background:#fff;box-shadow:0 10px 26px rgba(36,52,77,.08)}
+.project-info h3{color:#24344d}
+.project-info p,.project-count{color:#7d8aa0}
+.project-filters .filter-btn,.colour-controls .filter-btn{border-color:#b9c8da;color:#24344d;background:transparent}
+.project-filters .filter-btn.active,.project-filters .filter-btn:hover,.colour-controls .filter-btn.active,.colour-controls .filter-btn:hover{background:#24344d;border-color:#24344d;color:#fff}
+.project-filters select{background:#fff;border-color:#b9c8da;color:#24344d}
+.filter-btn:hover,.filter-btn.active{background:#24344d;border-color:#24344d;color:#fff}
+.swatch-card{background:#fff;color:#24344d;border-color:#dbe4ee}
+.site-footer{background:#24344d;color:#dbe4ee}
+.closing-cta{background:linear-gradient(90deg,rgba(36,52,77,.72),rgba(36,52,77,.45)),url('assets/dining-lounge.jpg') center/cover}
