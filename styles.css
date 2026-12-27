@@ -874,3 +874,24 @@ p,li,summary{color:#c3d0e4!important}
 .filter-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
 .filter-btn{cursor:pointer;padding:13px 20px;border-radius:14px;font-size:14px}
 .style-row .filter-btn{padding:10px 16px;font-size:13px}
+
+/* Golden theme (2026-12-27) */
+body{background:radial-gradient(900px 520px at 85% -5%,rgba(212,175,55,.32),transparent 60%),radial-gradient(720px 520px at -10% 32%,rgba(184,134,11,.20),transparent 60%),#0d0b07!important;color:#f5eedd}
+.site-header{background:rgba(18,14,8,.78)!important;border-bottom:1px solid rgba(212,175,55,.28)!important}
+.brand-copy small{color:#d4af37!important}
+.brand-mark{background:linear-gradient(135deg,#f3d27a,#b8860b)!important;color:#201604!important}
+.site-header .main-nav .nav-cta,.button{background:linear-gradient(135deg,#f3d27a,#c9971c)!important;color:#201604!important;box-shadow:0 14px 30px rgba(212,175,55,.38)!important}
+.wa-button{background:linear-gradient(135deg,#16a34a,#22c55e)!important;color:#fff!important}
+.section-soft,.section-dark,.projects-section,.closing-cta,.sub-cta{background:linear-gradient(145deg,rgba(120,86,18,.42),rgba(20,16,9,.94))!important;border-color:rgba(212,175,55,.28)!important}
+.maintenance-card,.service-card,.project-card,.steps>div,.faq details,.service-list li,.commercial-types article{background-color:#1a150c!important;border-color:rgba(212,175,55,.26)!important}
+.quick-actions a{background:rgba(212,175,55,.10)!important;border-color:rgba(212,175,55,.38)!important}
+.trust-points{color:#e8c766!important}
+.under-link{color:#e8c766!important;border-color:#d4af37!important}
+.filter-btn{background:rgba(255,255,255,.06)!important;border-color:rgba(212,175,55,.35)!important;color:#f5eedd!important}
+.filter-btn.active{background:linear-gradient(135deg,#f3d27a,#c9971c)!important;color:#201604!important;font-weight:700}
+p,li{color:#d8cdb2!important}
+.eyebrow{color:#d4af37!important}
+.steps b{background:linear-gradient(135deg,#f3d27a,#c9971c)!important;color:#201604!important}
+.service-list li::before{color:#d4af37!important}
+.other-services a{border-color:rgba(212,175,55,.35)!important}
+@media(max-width:900px){.main-nav{background:rgba(16,12,7,.98)!important}.main-nav>a{border-color:rgba(212,175,55,.22)!important}}
