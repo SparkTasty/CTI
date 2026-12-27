@@ -831,3 +831,7 @@ h1 em,h2 em,h3 em{color:inherit;font-style:normal}
 @media(max-width:900px){.sub-nav a:not(.nav-cta){display:none}.sub-hero{grid-template-columns:1fr;gap:24px}.sub-hero img{height:260px}.service-list{grid-template-columns:1fr}.sub-cta{padding:30px 20px}}
 .maintenance-card{position:relative;cursor:pointer}
 .card-link{position:absolute;inset:0;z-index:3}
+.site-header .main-nav a{color:#24344d!important;font-weight:600}
+.site-header .main-nav a:hover{color:#3d5a80!important}
+.site-header .main-nav .nav-cta{color:#fff!important}
+@media(max-width:900px){.main-nav{background:#fff!important}.main-nav>a{font-size:16px!important;padding:14px 0!important;color:#24344d!important}}
