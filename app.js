@@ -22,15 +22,15 @@ const styles = [
   {name:'Monochrome',group:'bold',desc:'',img:'projects/condominium-industrial-monochrome-living'}
 ];
 const projects = [
-  {title:'A Quiet City Home',type:'HDB',style:'Japandi',desc:'',img:'living-room'},
-  {title:'Light & Living',type:'HDB',style:'Scandinavian',desc:'',img:'dining-lounge'},
-  {title:'The Modern Residence',type:'Condominium',style:'Modern Luxury',desc:'',img:'bedroom'},
-  {title:'Natural Balance',type:'Landed',style:'Organic Modern',desc:'',img:'kitchen'},
-  {title:'The Work Collective',type:'Commercial',style:'Contemporary',desc:'',img:'home-office'},
-  {title:'Urban Form',type:'Commercial',style:'Industrial',desc:'',img:'home-office'},
-  {title:'Soft Geometry',type:'HDB',style:'Minimalist',desc:'',img:'boutique-retail'},
-  {title:'Timeless Layers',type:'Condominium',style:'Modern Classic',desc:'',img:'bathroom'},
-  {title:'Calm Retreat',type:'Landed',style:'Japandi',desc:'',img:'dining-lounge'},
+  {title:'Japandi living room',type:'HDB',style:'Japandi',desc:'',img:'projects/hdb-japandi-japandi-living'},
+  {title:'Scandinavian living room',type:'HDB',style:'Scandinavian',desc:'',img:'projects/hdb-scandinavian-scandinavian-living'},
+  {title:'Condo living room',type:'Condominium',style:'Modern Luxury',desc:'',img:'projects/hdb-modern-luxury-hotel-style-living'},
+  {title:'Landed kitchen',type:'Landed',style:'Contemporary',desc:'',img:'kitchen'},
+  {title:'Office interior',type:'Commercial',style:'Contemporary',desc:'',img:'home-office'},
+  {title:'Industrial kitchen',type:'Commercial',style:'Industrial',desc:'',img:'projects/commercial-industrial-dark-timber-kitchen'},
+  {title:'Minimalist living room',type:'HDB',style:'Minimalist',desc:'',img:'living-room'},
+  {title:'Classic condo living',type:'Condominium',style:'Modern Classic',desc:'',img:'projects/condominium-modern-classic-travertine-living'},
+  {title:'Landed living room',type:'Landed',style:'Japandi',desc:'',img:'projects/landed-scandinavian-bay-window-living'},
   {title:'All-White Living',type:'HDB',style:'Minimalist',desc:'',img:'projects/hdb-minimalist-all-white-living'},
   {title:'Compact HDB Living',type:'HDB',style:'Minimalist',desc:'',img:'projects/hdb-minimalist-compact-hdb-living'},
   {title:'Soft Grey Living',type:'Condominium',style:'Minimalist',desc:'',img:'projects/condominium-minimalist-soft-grey-living'},
@@ -83,7 +83,7 @@ let projectLimit=12;
 function renderProjects(type='all',style='all',resetLimit=true){
   if(resetLimit)projectLimit=12;
   const matches=projects.filter(p=>(type==='all'||p.type===type)&&(style==='all'||p.style===style));
-  document.getElementById('projectGrid').innerHTML=matches.slice(0,projectLimit).map(p=>`<article class="project-card"><img loading="lazy" src="${imageUrl(p.img,850)}" alt="Illustrative ${p.style} ${p.type} interior concept"/><div class="project-info"><span>ILLUSTRATIVE CONCEPT · ${p.type.toUpperCase()}</span><h3>${p.title}</h3><p>${p.style}</p></div></article>`).join('')||'<p>No concepts match those filters. Try another selection.</p>';
+  document.getElementById('projectGrid').innerHTML=matches.slice(0,projectLimit).map(p=>`<article class="project-card"><img loading="lazy" src="${imageUrl(p.img,850)}" alt="Illustrative ${p.style} ${p.type} interior concept"/><div class="project-info"><span>${p.type.toUpperCase()}</span><h3>${p.title}</h3><p>${p.style}</p></div></article>`).join('')||'<p>No concepts match those filters. Try another selection.</p>';
   const count=document.getElementById('projectCount');
   if(count)count.textContent=matches.length?`Showing ${Math.min(projectLimit,matches.length)} of ${matches.length} concepts`:'';
   const more=document.getElementById('projectMore');

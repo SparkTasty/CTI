@@ -808,3 +808,4 @@ h1 em,h2 em,h3 em{color:inherit;font-style:normal}
 .faq summary{cursor:pointer;color:#24344d;font-weight:600}
 .faq p{color:#5b6b82;margin:10px 0 0}
 @media(max-width:900px){.steps{grid-template-columns:1fr}.hero-image,.intro-image{transform:none}}
+.service-card::after,.style-card::after,.project-card::after,.maintenance-card::after{display:none!important}
