@@ -750,3 +750,36 @@ body{background:#f7fafc}
  .res-image{height:260px}
  .why-image{height:300px}
 }
+
+/* Fix empty sections + invisible header text (2026-12-27) */
+.site-header .brand-copy strong{color:#24344d!important}
+.site-header .brand-copy small{color:#7d8aa0!important}
+.menu-toggle{border:1px solid #b9c8da!important;border-radius:12px;background:#fff}
+.menu-toggle span{background:#24344d!important}
+.section{padding-block:64px}
+.section-heading{margin-bottom:30px}
+.commercial-feature{height:400px;padding:0!important}
+.commercial-feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.commercial-feature:after{background:linear-gradient(90deg,rgba(20,32,50,.68),rgba(20,32,50,.12) 70%)}
+.commercial-caption{z-index:2;left:34px;bottom:30px}
+.commercial-types{gap:16px;margin-top:18px}
+.commercial-types article{min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background-size:cover;background-position:center;position:relative;overflow:hidden}
+.commercial-types article:nth-child(1){background-image:linear-gradient(transparent 30%,rgba(20,32,50,.85)),url('assets/home-office.jpg')}
+.commercial-types article:nth-child(2){background-image:linear-gradient(transparent 30%,rgba(20,32,50,.85)),url('assets/boutique-retail.jpg')}
+.commercial-types article:nth-child(3){background-image:linear-gradient(transparent 30%,rgba(20,32,50,.85)),url('assets/restaurant.jpg')}
+.commercial-types article:nth-child(4){background-image:linear-gradient(transparent 30%,rgba(20,32,50,.85)),url('assets/grand-lounge.jpg')}
+.commercial-types article>span{color:#e0c184}
+.commercial-types h3{color:#fff;font-size:24px;margin:6px 0 2px}
+.commercial-types p{color:#dbe4ee;margin:0}
+.commercial-bottom{justify-content:center;margin-top:22px}
+.service-card>img{height:190px}
+.maintenance-card{min-height:0}
+.maintenance-copy{padding:22px}
+.reason-list>div{padding:16px 18px}
+@media(max-width:900px){
+ .section{padding-block:48px}
+ .commercial-feature{height:320px}
+ .commercial-caption{left:22px;bottom:22px}
+ .commercial-types{grid-template-columns:1fr 1fr}
+ .commercial-types article{min-height:190px;padding:18px}
+}
