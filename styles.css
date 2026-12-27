@@ -783,3 +783,28 @@ body{background:#f7fafc}
  .commercial-types{grid-template-columns:1fr 1fr}
  .commercial-types article{min-height:190px;padding:18px}
 }
+
+/* More human, less AI (2026-12-27) */
+h1 em,h2 em,h3 em{color:inherit;font-style:normal}
+.section-heading{text-align:left;margin-bottom:28px}
+.section-heading h2{margin:0}
+.section-heading>p{margin:10px 0 0}
+.eyebrow{display:none}
+.hero .eyebrow{display:block}
+.service-card,.style-card,.project-card,.maintenance-card,.commercial-types article{border-radius:14px}
+.hero-image,.intro-image,.res-image,.why-image,.commercial-feature{border-radius:18px}
+.button,.filter-btn,.main-nav .nav-cta{border-radius:10px}
+.projects-section,.closing-cta{border-radius:20px}
+.hero-image{transform:rotate(.6deg)}
+.intro-image{transform:rotate(-.6deg)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:44px}
+.steps>div{background:#fff;border:1px solid #dbe4ee;border-radius:14px;padding:24px}
+.steps b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#dfe7ef;color:#24344d;font-family:Georgia,serif}
+.steps h3{font-family:Georgia,serif;font-weight:400;color:#24344d;margin:14px 0 6px}
+.steps p{color:#5b6b82;margin:0;font-size:13px}
+.faq{max-width:760px}
+.faq h2{font-family:Georgia,serif;font-weight:400;color:#24344d}
+.faq details{background:#fff;border:1px solid #dbe4ee;border-radius:12px;padding:16px 20px;margin-bottom:10px}
+.faq summary{cursor:pointer;color:#24344d;font-weight:600}
+.faq p{color:#5b6b82;margin:10px 0 0}
+@media(max-width:900px){.steps{grid-template-columns:1fr}.hero-image,.intro-image{transform:none}}
