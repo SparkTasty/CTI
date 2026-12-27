@@ -675,3 +675,78 @@ body{background:#f7fafc}
 .swatch-card{background:#fff;color:#24344d;border-color:#dbe4ee}
 .site-footer{background:#24344d;color:#dbe4ee}
 .closing-cta{background:linear-gradient(90deg,rgba(36,52,77,.72),rgba(36,52,77,.45)),url('assets/dining-lounge.jpg') center/cover}
+
+/* New layout (2026-12-27): split hero, rounded cards, photo-led */
+.announcement{display:none}
+.site-header{height:72px;box-shadow:0 6px 24px rgba(36,52,77,.06)}
+.brand-mark{border-radius:12px}
+.main-nav .nav-cta{border-radius:999px;padding:11px 18px}
+.hero{min-height:0;height:auto;background:linear-gradient(120deg,#ffffff 0%,#eef3f8 55%,#dfe7ef 100%);color:#24344d;display:block;padding:56px 0 64px}
+.hero::before,.hero::after,.hero-note{display:none!important}
+.hero-image{position:absolute;top:48px;bottom:48px;left:auto;right:max(32px,calc((100% - 1240px)/2));width:min(46%,620px);border-radius:28px;box-shadow:0 30px 60px rgba(36,52,77,.22)}
+.hero-shade{display:none}
+.hero-content{position:relative;z-index:1;padding:36px 0}
+.hero .eyebrow{color:#b28c46}
+.hero h1{color:#24344d;max-width:560px;font-size:clamp(44px,5.4vw,72px);line-height:1.08}
+.hero h1 em{color:#7d9bbd}
+.hero-lead{color:#5b6b82;max-width:460px;font-size:16px}
+.hero-actions{gap:14px;flex-wrap:wrap}
+.button{border-radius:999px;padding:16px 26px}
+.text-link.light-link{color:#24344d;border:1px solid #b9c8da;border-radius:999px;padding:15px 24px;background:#fff}
+.section{padding-block:84px}
+.section-heading{display:block;text-align:center;margin-bottom:40px}
+.section-heading h2{margin:0 auto}
+.section-heading>p{margin:14px auto 0;max-width:520px}
+.eyebrow{letter-spacing:.22em}
+.intro-section{grid-template-columns:1fr 1fr;gap:56px}
+.intro-label{display:none}
+.intro-image{height:420px;border-radius:28px;overflow:hidden;box-shadow:0 24px 48px rgba(36,52,77,.16)}
+.intro-image img,.res-image img,.why-image img{border-radius:28px}
+.service-grid{gap:20px}
+.service-card{border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(36,52,77,.09)}
+.service-card>img{height:210px}
+.service-card-copy{padding:20px 22px 24px}
+.service-card p{min-height:0}
+.style-tabs,.project-filters{justify-content:center}
+.filter-btn{border-radius:999px;padding:10px 18px}
+.style-grid{gap:18px}
+.style-card{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 14px 30px rgba(36,52,77,.12)}
+.style-card img{height:280px}
+.style-card h3{position:absolute;left:0;right:0;bottom:0;margin:0;padding:44px 18px 16px;color:#fff;background:linear-gradient(transparent,rgba(20,32,50,.82))}
+.style-card p{display:none}
+.residential-list{gap:56px}
+.res-row{gap:56px}
+.res-image{height:400px;border-radius:28px;overflow:hidden;box-shadow:0 24px 48px rgba(36,52,77,.16)}
+.commercial-feature{border-radius:28px;overflow:hidden}
+.commercial-types article{background:#fff;border:0;border-radius:20px;padding:22px;box-shadow:0 12px 28px rgba(36,52,77,.08)}
+.maintenance-grid{gap:20px}
+.maintenance-card{border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(36,52,77,.09)}
+.projects-section{border-radius:36px;margin:0 18px}
+.project-grid{gap:18px}
+.project-card{position:relative;border-radius:22px;overflow:hidden}
+.project-card img{height:300px}
+.project-info{position:absolute;left:0;right:0;bottom:0;padding:52px 18px 16px;background:linear-gradient(transparent,rgba(20,32,50,.85))}
+.project-info h3{color:#fff}
+.project-info p,.project-info>span{color:#dbe4ee}
+.project-filters select{border-radius:999px;padding:10px 16px}
+.why-section{gap:56px}
+.why-image{height:520px;border-radius:28px;overflow:hidden;box-shadow:0 24px 48px rgba(36,52,77,.16)}
+.reason-list>div{background:#fff;border:0;border-radius:18px;padding:18px 20px;margin-bottom:12px;box-shadow:0 10px 24px rgba(36,52,77,.07)}
+.closing-cta{border-radius:36px;margin:0 18px 18px;padding:84px 0}
+.site-footer{border-radius:36px 36px 0 0}
+@media(max-width:900px){
+ .hero{padding:36px 0 44px}
+ .hero-content{padding:8px 0 0}
+ .hero h1{max-width:none}
+ .hero-image{position:relative;top:auto;bottom:auto;right:auto;width:calc(100% - 40px);height:300px;margin:28px auto 0}
+ .intro-section{grid-template-columns:1fr;gap:28px}
+ .intro-image{height:300px}
+ .projects-section,.closing-cta{margin-inline:10px;border-radius:26px}
+ .section{padding-block:60px}
+}
+@media(max-width:650px){
+ .style-card img{height:200px}
+ .project-card img{height:220px}
+ .res-image{height:260px}
+ .why-image{height:300px}
+}
