@@ -895,3 +895,11 @@ p,li{color:#d8cdb2!important}
 .service-list li::before{color:#d4af37!important}
 .other-services a{border-color:rgba(212,175,55,.35)!important}
 @media(max-width:900px){.main-nav{background:rgba(16,12,7,.98)!important}.main-nav>a{border-color:rgba(212,175,55,.22)!important}}
+
+/* Golden palette everywhere — no blue left */
+.res-row,.commercial-feature,.commercial-types article,.intro-section,.why-section,.contact-card,.maintenance-card,.service-card,.project-card,.steps>div,.faq details,.service-list li{background:linear-gradient(160deg,#2a2113,#171208)!important;background-color:#1d170d!important;border:1px solid rgba(212,175,55,.30)!important}
+.res-copy,.commercial-copy,.project-info,.maintenance-copy,.service-copy{background:transparent!important}
+.site-footer{background:#0a0805!important}
+.brand-copy small{color:#d4af37!important}
+.menu-toggle{border-color:rgba(212,175,55,.45)!important}
+a{color:#e8c766}
