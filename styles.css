@@ -829,3 +829,5 @@ h1 em,h2 em,h3 em{color:inherit;font-style:normal}
 .other-services{display:flex;flex-wrap:wrap;gap:12px}
 .other-services a{background:#fff;border:1px solid #b9c8da;border-radius:10px;padding:13px 20px;color:#24344d}
 @media(max-width:900px){.sub-nav a:not(.nav-cta){display:none}.sub-hero{grid-template-columns:1fr;gap:24px}.sub-hero img{height:260px}.service-list{grid-template-columns:1fr}.sub-cta{padding:30px 20px}}
+.maintenance-card{position:relative;cursor:pointer}
+.card-link{position:absolute;inset:0;z-index:3}
