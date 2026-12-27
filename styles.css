@@ -871,3 +871,6 @@ section,.section,.hero,.intro-section,.services-section,.residential-section,.co
 h1,h2,h3,h4{color:#fff!important}
 p,li,summary{color:#c3d0e4!important}
 .service-list li,.faq summary{color:#fff!important}
+.filter-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.filter-btn{cursor:pointer;padding:13px 20px;border-radius:14px;font-size:14px}
+.style-row .filter-btn{padding:10px 16px;font-size:13px}

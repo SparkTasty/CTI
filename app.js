@@ -71,6 +71,7 @@ const projects = [
 const imageUrl=(id,w=900)=>`assets/${id}.jpg`;
 function renderStyles(filter='all'){
   const grid=document.getElementById('styleGrid');
+  if(!grid)return;
   grid.innerHTML=styles.filter(s=>filter==='all'||s.group===filter).map(s=>`<article class="style-card" tabindex="0" role="button" aria-label="${s.name} design inspiration" data-style="${s.name}"><img loading="lazy" src="${imageUrl(s.img,700)}" alt="${s.name} interior inspiration"/><h3>${s.name}</h3><p></p></article>`).join('');
 }
 let projectLimit=12;
@@ -89,10 +90,13 @@ function updateWhatsapp(){const url=whatsappUrl(CONFIG.whatsappGreeting);documen
 document.addEventListener('DOMContentLoaded',()=>{
   renderStyles();renderProjects();updateWhatsapp();document.getElementById('year').textContent=new Date().getFullYear();
   const menu=document.getElementById('menuToggle'),nav=document.getElementById('mainNav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
-  document.getElementById('styleFilters').addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(!b)return;setActive(e.currentTarget,b);renderStyles(b.dataset.filter)});
-  document.getElementById('styleGrid').addEventListener('click',e=>{const card=e.target.closest('[data-style]');if(card){const url=whatsappUrl(`Hello Cheng Tai Interior, I am interested in the ${card.dataset.style} design style. Please contact me to discuss.`);if(url)window.open(url,'_blank','noopener,noreferrer');}});
-  const projectFilters=document.getElementById('projectFilters');let projectType='all';projectFilters.addEventListener('click',e=>{const b=e.target.closest('[data-type]');if(!b)return;projectType=b.dataset.type;setActive(projectFilters,b);renderProjects(projectType,document.getElementById('projectStyle').value)});document.getElementById('projectStyle').addEventListener('change',e=>renderProjects(projectType,e.target.value));
-  document.getElementById('projectMore')?.addEventListener('click',()=>{projectLimit+=12;renderProjects(projectType,document.getElementById('projectStyle').value,false)});
+  document.getElementById('styleFilters')?.addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(!b)return;setActive(e.currentTarget,b);renderStyles(b.dataset.filter)});
+  document.getElementById('styleGrid')?.addEventListener('click',e=>{const card=e.target.closest('[data-style]');if(card){const url=whatsappUrl(`Hello Cheng Tai Interior, I am interested in the ${card.dataset.style} design style. Please contact me to discuss.`);if(url)window.open(url,'_blank','noopener,noreferrer');}});
+  const projectFilters=document.getElementById('projectFilters');let projectType='all',projectStyle='all';
+  projectFilters.addEventListener('click',e=>{const b=e.target.closest('[data-type]');if(!b)return;projectType=b.dataset.type;setActive(projectFilters,b);renderProjects(projectType,projectStyle)});
+  const styleButtons=document.getElementById('projectStyleButtons');
+  styleButtons?.addEventListener('click',e=>{const b=e.target.closest('[data-style]');if(!b)return;projectStyle=b.dataset.style;setActive(styleButtons,b);renderProjects(projectType,projectStyle)});
+  document.getElementById('projectMore')?.addEventListener('click',()=>{projectLimit+=12;renderProjects(projectType,projectStyle,false)});
 
 });
 
