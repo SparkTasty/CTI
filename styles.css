@@ -860,3 +860,14 @@ p,.section-heading>p{color:#aebdd2!important}
 .site-footer{background:#050a15!important;color:#aebdd2}
 .other-services a{background:rgba(255,255,255,.07);color:#fff;border-color:rgba(147,197,253,.3)}
 @media(max-width:900px){.main-nav{background:rgba(8,15,30,.97)!important}.main-nav>a{color:#fff!important;border-color:rgba(147,197,253,.18)!important}.quick-actions{grid-template-columns:repeat(2,1fr);margin-top:18px}.hero-image{transform:none}}
+
+/* 3D Glass colour fix: no leftover cream */
+section,.section,.hero,.intro-section,.services-section,.residential-section,.commercial-section,.maintenance-section,.why-section,.human-section,.subpage{background:transparent!important}
+.section-soft,.section-dark,.projects-section,.closing-cta{background:linear-gradient(145deg,rgba(30,58,138,.45),rgba(10,18,35,.9))!important}
+.maintenance-card,.service-card,.project-card,.steps>div,.faq details,.service-list li,.commercial-types article,.res-row,.contact-card{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04))!important;background-color:#101c31!important}
+.brand-copy strong,.site-header .brand-copy strong{color:#fff!important}
+.under-link{color:#7dd3fc!important;border-color:#38bdf8!important}
+.maintenance-copy,.service-copy,.project-copy{background:transparent!important}
+h1,h2,h3,h4{color:#fff!important}
+p,li,summary{color:#c3d0e4!important}
+.service-list li,.faq summary{color:#fff!important}
